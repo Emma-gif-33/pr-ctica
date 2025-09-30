@@ -1,0 +1,124 @@
+:root{
+  --main-c: rgb(148, 121, 103);
+  --second-color: hsl(24, 52%, 88%);
+  --navbar-color: rgb(80, 59, 46);
+  --border-r:.2rem;
+}
+
+html *{
+ margin: 0; 
+ padding: 0;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ box-sizing: border-box; 
+}
+
+p{
+  font-size: 1.1rem;
+  line-height: 1.6; 
+  color: #333;
+}
+
+a{
+  text-decoration: none;
+  color: var(--navbar-color);
+}
+
+ul, li{
+  list-style: none;
+}
+
+h1{
+  font-size: 2.8rem;
+}
+h2{
+  font-size: 2.5rem;
+}
+
+.header-landing{
+  display: flex;
+  justify-content: center;
+  background: rgb(255, 255, 255);
+  padding: 0.50rem;
+}
+
+.logo-header{
+  max-height: 35px;
+  max-width: 35px;
+  margin-right: auto; 
+  margin-left: 2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.0rem;
+  font-size: large;
+  padding: 0.5rem;
+}
+
+
+.receta-detalle {
+  max-width: 900px; 
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+#titulo-receta {
+  text-align: center;
+  color: var(--main-c);
+  margin-bottom: 2rem;
+}
+
+#imagen-receta {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover; 
+  border-radius: 10px; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 3rem;
+}
+
+.info-receta {
+  display: grid;
+  grid-template-columns: 1fr 2fr; 
+  gap: 40px;
+  margin-bottom: 3rem;
+}
+
+.ingredientes h2, .instrucciones h2 {
+  border-bottom: 3px solid var(--second-color);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+#lista-ingredientes li {
+  background-color: #f9f9f9;
+  padding: 0.75rem;
+  border-left: 4px solid var(--main-c);
+  margin-bottom: 0.5rem;
+  border-radius: var(--border-r);
+}
+
+#video-receta {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+#video-receta h2 {
+    margin-bottom: 1.5rem;
+}
+
+#video-receta iframe {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.menu-footer-section{
+  padding: 1rem 0;
+  background-color: var(--second-color);
+}
+
+.footer-creds{
+  display: flex;
+  justify-content: center;
+}
